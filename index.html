@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yazeed Altawil – Web design & development</title>
+    <meta name="description" content="Yazeed Altawil designs and builds fast, clear websites for businesses in Saudi Arabia.">
+    <meta property="og:title" content="Yazeed Altawil – Web design & development">
+    <meta property="og:description" content="Fast, clear websites for growing Saudi businesses.">
+    <meta property="og:image" content="assets/portrait.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Almarai:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a href="#top" class="wordmark" aria-label="Yazeed Altawil, home">
+                <span class="first" data-i18n="markFirst">yazeed</span><span data-i18n="markLast">altawil</span><span class="dot">.</span>
+            </a>
+            <div class="header-actions">
+                <button id="lang" class="text-btn" type="button" lang="ar">العربية</button>
+                <a href="#contact" class="pill">
+                    <span data-i18n="talk">Let's talk</span>
+                    <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                </a>
+                <button id="menu-open" class="icon-btn" type="button" aria-expanded="false" aria-controls="menu">
+                    <span class="sr-only" data-i18n-label="menuOpen"></span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Full-screen menu -->
+    <div id="menu" class="menu" role="dialog" aria-modal="true" aria-labelledby="menu-title">
+        <div class="site-header">
+            <div class="wrap">
+                <span class="wordmark" id="menu-title">
+                    <span class="first" data-i18n="markFirst">yazeed</span><span data-i18n="markLast">altawil</span><span class="dot">.</span>
+                </span>
+                <div class="header-actions">
+                    <button id="menu-close" class="icon-btn" type="button" data-i18n-label="menuClose">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="wrap menu-links" aria-label="Main">
+            <a href="#work" data-i18n="navWork">Work</a>
+            <a href="#services" data-i18n="navServices">Services</a>
+            <a href="#about" data-i18n="navAbout">About</a>
+            <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+    </div>
+
+    <main id="main">
+        <span id="top"></span>
+
+        <!-- Hero -->
+        <section class="hero wrap" aria-labelledby="hero-title">
+            <p class="hello rise" data-i18n="hello">Hello! I'm Yazeed.</p>
+            <h1 id="hero-title" class="display rise" style="--i:1">
+                <span data-i18n="heroA"></span><span class="tone" data-i18n="heroB"></span>
+            </h1>
+            <div class="hero-foot rise" style="--i:2">
+                <a href="#contact" class="pill pill--solid pill--lg">
+                    <span data-i18n="talk">Let's talk</span>
+                    <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                </a>
+                <p data-i18n="heroSub"></p>
+            </div>
+        </section>
+
+        <!-- Work: edit the CASES list in the script at the bottom -->
+        <section id="work" class="section wrap" aria-labelledby="work-title">
+            <h2 id="work-title" class="section-title" data-i18n="workTitle">Selected work</h2>
+            <div id="cases" class="work-grid"></div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section wrap" aria-labelledby="services-title">
+            <h2 id="services-title" class="section-title" data-i18n="servicesTitle">Services</h2>
+            <ul id="services-list" class="services"></ul>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section wrap about" aria-labelledby="about-title">
+            <figure class="portrait">
+                <img src="assets/portrait.jpg" width="1050" height="1400" loading="lazy" data-i18n-alt="photoAlt" alt="">
+            </figure>
+            <div>
+                <h2 id="about-title" class="section-title" data-i18n="aboutTitle">About</h2>
+                <p class="about-text" data-i18n="aboutText"></p>
+                <h3 class="exp-title" data-i18n="expTitle">Experience</h3>
+                <ol id="experience" class="experience"></ol>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+            <div class="wrap">
+                <h2 id="contact-title" class="display">
+                    <span data-i18n="contactA"></span><span class="tone" data-i18n="contactB"></span>
+                </h2>
+                <div class="contact-grid">
+                    <p class="contact-lead" data-i18n="contactSub"></p>
+                    <div class="contact-links">
+                        <a id="mail" class="mail-link" href="#" dir="ltr"></a>
+                        <a id="linkedin" class="pill pill--light pill--lg" href="#" target="_blank" rel="noopener">
+                            <span>LinkedIn</span>
+                            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span id="year"></span>
+            <a href="#top" data-i18n="toTop">Back to top</a>
+        </div>
+    </footer>
+
+    <script>
+        /* ================= EDIT HERE ================= */
+        const EMAIL = 'yazeedaltawiil@gmail.com';                     // your email address
+        const LINKEDIN = 'https://www.linkedin.com/in/yazeed-altawil'; // your LinkedIn profile URL
+
+        // Projects. Set placeholder: false once a project is real.
+        // url: link to the live site or case study ('' for no link)
+        // image: path to a screenshot in assets/, e.g. 'assets/project-1.jpg' ('' shows a blank browser frame)
+        const CASES = [
+            {
+                placeholder: true, url: '', image: '',
+                en: { title: 'Project name', type: 'Client or industry', text: 'One or two sentences on the problem, what you built, and the result.' },
+                ar: { title: 'اسم المشروع', type: 'العميل أو المجال', text: 'جملة أو جملتان عن المشكلة وما بنيته والنتيجة.' }
+            },
+            {
+                placeholder: true, url: '', image: '',
+                en: { title: 'Project name', type: 'Client or industry', text: 'One or two sentences on the problem, what you built, and the result.' },
+                ar: { title: 'اسم المشروع', type: 'العميل أو المجال', text: 'جملة أو جملتان عن المشكلة وما بنيته والنتيجة.' }
+            },
+            {
+                placeholder: true, url: '', image: '',
+                en: { title: 'Project name', type: 'Client or industry', text: 'One or two sentences on the problem, what you built, and the result.' },
+                ar: { title: 'اسم المشروع', type: 'العميل أو المجال', text: 'جملة أو جملتان عن المشكلة وما بنيته والنتيجة.' }
+            }
+        ];
+
+        const SERVICES = [
+            {
+                en: { t: 'Web design', d: 'Clear layouts that explain your business and lead visitors to get in touch.' },
+                ar: { t: 'تصميم المواقع', d: 'تصاميم واضحة تشرح عملك وتقود الزائر للتواصل معك.' }
+            },
+            {
+                en: { t: 'Web development', d: 'Fast websites that work on every screen, in Arabic and English.' },
+                ar: { t: 'تطوير المواقع', d: 'مواقع سريعة تعمل على جميع الشاشات، بالعربية والإنجليزية.' }
+            }
+        ];
+
+        const EXPERIENCE = [
+            { when: '2025 –', en: { r: 'Associate, Platform Delivery & Product', o: 'TAM' }, ar: { r: 'مساعد، تسليم المنصات والمنتج', o: 'TAM' } },
+            { when: '2023 – 2025', en: { r: 'Senior Analyst, UI Engineer', o: 'TAM' }, ar: { r: 'محلل أول، مهندس واجهات', o: 'TAM' } },
+            { when: '2021 – 2023', en: { r: 'IT Support', o: 'Arabian Homes' }, ar: { r: 'دعم تقني', o: 'Arabian Homes' } }
+        ];
+
+        const T = {
+            en: {
+                skip: 'Skip to content', markFirst: 'yazeed', markLast: 'altawil',
+                talk: "Let's talk", menuOpen: 'Open menu', menuClose: 'Close menu',
+                navWork: 'Work', navServices: 'Services', navAbout: 'About', navContact: 'Contact',
+                hello: "Hello! I'm Yazeed.",
+                heroA: 'Fast, clear websites for growing ', heroB: 'Saudi businesses.',
+                heroSub: 'A web designer and UI engineer in Saudi Arabia. I design and build sites that explain what you do and bring in enquiries.',
+                workTitle: 'Selected work', view: 'View project', placeholder: 'Placeholder',
+                servicesTitle: 'Services',
+                aboutTitle: 'About',
+                aboutText: 'I work on platform delivery and product at TAM, after two years there as a UI engineer. Alongside that, I design and build websites for businesses and startups, from the first sketch to launch.',
+                photoAlt: 'Yazeed Altawil wearing a red shemagh and glasses',
+                expTitle: 'Experience',
+                contactA: 'Have a project? ', contactB: "Let's talk.",
+                contactSub: 'Email me about your business and what you need. I reply within two working days.',
+                toTop: 'Back to top', toggle: 'العربية', toggleLang: 'ar',
+                title: 'Yazeed Altawil – Web design & development', copy: 'Yazeed Altawil'
+            },
+            ar: {
+                skip: 'تخطَّ إلى المحتوى', markFirst: 'يزيد ', markLast: 'الطويل',
+                talk: 'لنتحدث', menuOpen: 'فتح القائمة', menuClose: 'إغلاق القائمة',
+                navWork: 'الأعمال', navServices: 'الخدمات', navAbout: 'نبذة', navContact: 'تواصل',
+                hello: 'أهلاً! أنا يزيد.',
+                heroA: 'مواقع سريعة وواضحة ', heroB: 'للأعمال السعودية الطموحة.',
+                heroSub: 'مصمم مواقع ومهندس واجهات في السعودية. أصمم وأبني مواقع تشرح ما تقدمه وتجلب لك العملاء.',
+                workTitle: 'أعمال مختارة', view: 'عرض المشروع', placeholder: 'مثال',
+                servicesTitle: 'الخدمات',
+                aboutTitle: 'نبذة',
+                aboutText: 'أعمل في تسليم المنصات والمنتج في TAM، بعد سنتين فيها مهندساً للواجهات. وإلى جانب ذلك أصمم وأبني مواقع للشركات والمشاريع الناشئة، من أول فكرة حتى الإطلاق.',
+                photoAlt: 'يزيد الطويل بالشماغ الأحمر والنظارة',
+                expTitle: 'الخبرة',
+                contactA: 'عندك مشروع؟ ', contactB: 'لنتحدث.',
+                contactSub: 'راسلني عن عملك وما تحتاجه، وسأرد عليك خلال يومي عمل.',
+                toTop: 'العودة للأعلى', toggle: 'English', toggleLang: 'en',
+                title: 'يزيد الطويل – تصميم وتطوير المواقع', copy: 'يزيد الطويل'
+            }
+        };
+        /* ================= END EDIT ================= */
+
+        const $ = id => document.getElementById(id);
+        const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        const ARROW = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
+
+        let lang = 'en';
+        try { lang = localStorage.getItem('lang') || 'en'; } catch (e) { }
+        if (!T[lang]) lang = 'en';
+
+        function caseHTML(c, t) {
+            const x = c[lang];
+            const visual = c.image
+                ? `<img src="${esc(c.image)}" alt="${esc(x.title)}" loading="lazy">`
+                : `<div class="mock" aria-hidden="true"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-line"></div><div class="mock-line"></div><div class="mock-line"></div><div class="mock-line"></div></div>`;
+            const tag = c.placeholder ? `<span class="placeholder-tag">${t.placeholder}</span>` : '';
+            const inner = `<div class="shot">${visual}${tag}</div>
+                <div class="case-meta"><h3>${esc(x.title)}</h3><span>${esc(x.type)}</span></div>
+                <p>${esc(x.text)}</p>`;
+            return c.url
+                ? `<a class="case" href="${esc(c.url)}" target="_blank" rel="noopener">${inner}</a>`
+                : `<article class="case">${inner}</article>`;
+        }
+
+        function render() {
+            const t = T[lang];
+            const root = document.documentElement;
+            root.lang = lang;
+            root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            document.title = t.title;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t[el.dataset.i18n]; });
+            document.querySelectorAll('[data-i18n-label]').forEach(el => {
+                const v = t[el.dataset.i18nLabel];
+                if (el.classList.contains('sr-only')) el.textContent = v; else el.setAttribute('aria-label', v);
+            });
+            document.querySelectorAll('[data-i18n-alt]').forEach(el => { el.alt = t[el.dataset.i18nAlt]; });
+
+            const toggle = $('lang');
+            toggle.textContent = t.toggle;
+            toggle.lang = t.toggleLang;
+
+            $('cases').innerHTML = CASES.map(c => caseHTML(c, t)).join('');
+            $('services-list').innerHTML = SERVICES.map(s =>
+                `<li><h3>${esc(s[lang].t)}</h3><p>${esc(s[lang].d)}</p></li>`).join('');
+            $('experience').innerHTML = EXPERIENCE.map(e =>
+                `<li><div><p class="role">${esc(e[lang].r)}</p><p class="org">${esc(e[lang].o)}</p></div><p class="when" dir="ltr">${esc(e.when)}</p></li>`).join('');
+
+            $('year').textContent = '© ' + new Date().getFullYear() + ' ' + t.copy;
+        }
+
+        $('mail').href = 'mailto:' + EMAIL;
+        $('mail').textContent = EMAIL;
+        $('linkedin').href = LINKEDIN;
+
+        $('lang').addEventListener('click', () => {
+            lang = lang === 'en' ? 'ar' : 'en';
+            try { localStorage.setItem('lang', lang); } catch (e) { }
+            render();
+        });
+
+        /* Menu */
+        const menu = $('menu'), openBtn = $('menu-open'), closeBtn = $('menu-close');
+        const behind = [document.querySelector('body > .site-header'), $('main'), document.querySelector('.site-footer')];
+
+        function setMenu(open) {
+            menu.classList.toggle('is-open', open);
+            document.body.classList.toggle('menu-open', open);
+            openBtn.setAttribute('aria-expanded', open);
+            behind.forEach(el => { el.inert = open; });
+            (open ? closeBtn : openBtn).focus();
+        }
+        openBtn.addEventListener('click', () => setMenu(true));
+        closeBtn.addEventListener('click', () => setMenu(false));
+        menu.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+        document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('is-open')) setMenu(false); });
+
+        render();
+    </script>
+</body>
+
+</html>
