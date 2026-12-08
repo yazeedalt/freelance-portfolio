@@ -687,6 +687,87 @@ html[lang="ar"] .about-text {
     outline-color: var(--paper);
 }
 
+/* ===== Recruiter page ===== */
+.icon {
+    width: 1.1em;
+    height: 1.1em;
+    flex-shrink: 0;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.timeline {
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+    border-top: 1.5px solid var(--ink);
+}
+
+.timeline li {
+    display: grid;
+    gap: .5rem 3rem;
+    padding-block: clamp(1.75rem, 3vw, 2.5rem);
+    border-bottom: 1px solid var(--line);
+}
+
+@media (min-width: 800px) {
+    .timeline li {
+        grid-template-columns: 1fr 3fr;
+        align-items: baseline;
+    }
+}
+
+.timeline .when {
+    color: var(--mute);
+    font-size: 1.125rem;
+    font-variant-numeric: tabular-nums;
+}
+
+[dir="rtl"] .timeline .when {
+    text-align: right;
+}
+
+.timeline h3 {
+    font-size: clamp(1.75rem, 3.4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+}
+
+html[lang="ar"] .timeline h3 {
+    letter-spacing: 0;
+    line-height: 1.35;
+}
+
+.timeline .org {
+    margin-top: .4rem;
+    font-size: 1.125rem;
+    color: var(--mute);
+}
+
+.timeline .detail {
+    margin-top: .75rem;
+    max-width: 60ch;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.skill-list li {
+    padding: .45em 1.1em;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    font-size: clamp(1.25rem, 2.6vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
 /* ===== Footer ===== */
 .site-footer {
     background: var(--ink);
@@ -721,7 +802,8 @@ html[lang="ar"] .about-text {
         width: 56px;
     }
 
-    .pill--lg {
+    .pill--lg,
+    .hero-actions {
         width: 100%;
         justify-content: center;
     }
